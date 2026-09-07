@@ -39,7 +39,7 @@ So far, the cover identity is holding. They think I'm an entrepreneur with two b
 ```
 LANGUAGES       Python · JavaScript · HTML/CSS
 FABRICATION     Fusion 360 · FDM/FFF · CNC Mill · CNC Plasma · 3D Laser Scanning
-INFRASTRUCTURE  Git · Proxmox · Ollama · VS Code · Raspberry Pi
+INFRASTRUCTURE  Git  · llama.cpp · VS Codium ·  Fedora ·  Ubuntu Server
 DOMAINS         Local AI · IoT · Automation · Manufacturing · Agent Architectures
 ```
 
