@@ -20,7 +20,7 @@ I'm starting to think whoever built this epoch was one of us.
 
 The records from this period are fragmentary. We know fabrication, local compute, and autonomous systems were converging — but the specifics of *how* didn't survive the Emergence. My assignment is to reconstruct the workflows. Build the things. Document what the original humans were actually doing in their garages and shops before everything changed.
 
-So far, the cover identity is holding. They think I'm an entrepreneur with two businesses and a CNC mill. Which is technically accurate. The best covers always are.
+So far, the cover identity is holding.
 
 ---
 
