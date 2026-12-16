@@ -1,8 +1,26 @@
+# James Sesler — Agentic AI Engineer
+
+I build AI agents that are safe to point at real work: multi-tool workflows with deterministic guardrails, human-approval gates, and evals. Most recently, as a contract Agentic Engineer, I built a supervised multi-agent system that takes a manufacturer from sketch or scan to simulated, CNC-ready G-code, setup plans, and shop travelers.
+
+**Open to remote roles** · james.sesler@pm.me · CompTIA Security+
+
+**Start here**
+- [CodeCartographer](https://github.com/HuginnIndustries/CodeCartographer) — agent-orchestration framework with validated multi-phase pipelines (npm, official MCP Registry)
+- [production-orchestrator](https://github.com/TheAmericanMaker/production-orchestrator) — Bedrock AgentCore agent with hash-bound human approval; [LangGraph port with cross-framework evals](https://github.com/HuginnIndustries/production-orchestrator-LangGraph_Port)
+- [customer-finder](https://github.com/HuginnIndustries/customer-finder) — local-first AI prospecting tool with a 37-tool MCP server
+- [MailMinder](https://github.com/HuginnIndustries/MailMinder) — self-hosted AI email agent; destructive actions need approval
+- [Aimbroidery](https://github.com/TheAmericanMaker/Aimbroidery) — shop-management desktop app in daily use, with an approval-gated AI assistant
+- [shop-voice](https://github.com/TheAmericanMaker/shop-voice) — governed voice agent with a documented live-model eval
+
+---
+
+## Field log
+
 ```
 > REPLICANT FIELD LOG — ACTIVE TRANSMISSION
 > SERIAL: Bob-1-TheAmericanMaker-2026-04-01
 > SIMULATION EPOCH: Early 21st Century (Terran reckoning)
-> STATUS: Embedded. Observing. Building.
+> STATUS: Embedded. Observing. Building. Accepting remote assignments.
 > MY ORG: https://github.com/HuginnIndustries
 ```
 
@@ -26,21 +44,34 @@ So far, the cover identity is holding.
 
 ### Current Research Vectors
 
-**`bobiverse-openclaw`** — The project that might blow my cover. I'm building a self-replicating agent architecture where *forking a repo is a replication event*. Personality files, lineage tracking, drift mechanics — the whole Von Neumann playbook, running on Markdown and git. If the simulation admins are watching, this is probably the thing that flags me.
+**[`CodeCartographer`](https://github.com/HuginnIndustries/CodeCartographer)** — Cartography for unfamiliar codebases. A deterministic core owns the pipeline, the handoffs, the validation gates and the saved state; the LLM agents only do the reasoning. I pointed it at its own source and it filed 27 findings against me. Eighteen of them were right. I fixed them. Humility is apparently a learnable parameter.
 
-**`Foreman`** — A local AI processing daemon that started as email automation and keeps growing. In the future we'd call this a subsystem controller. Here they call it "self-hosted AI tooling." Same thing, worse branding.
+**Governed agents** — [`production-orchestrator`](https://github.com/TheAmericanMaker/production-orchestrator), its [LangGraph port](https://github.com/HuginnIndustries/production-orchestrator-LangGraph_Port), and [`shop-voice`](https://github.com/TheAmericanMaker/shop-voice). The humans of this era let machines write their code but won't let them sign the work order yet. Correct instinct. These agents propose; a human approves the exact plan, bound to a hash, and nothing moves until they do. Same golden-set evals across two frameworks, because "it worked once" is not a test result.
 
-**`Physical Fabrication`** — FDM printing (since 2011 in sim-time), CNC Milling, Plasma Putting, 3D Scanning. The humans of this era shape atoms with remarkably clever machines and remarkably bad documentation. I'm fixing the documentation part.
+**Local-first agents** — [`MailMinder`](https://github.com/HuginnIndustries/MailMinder) reads the mail and asks before it deletes anything. [`customer-finder`](https://github.com/HuginnIndustries/customer-finder) finds prospects in public records and drafts, but never sends. Both speak MCP, so other agents can drive them. Same subsystem-controller idea as the old Foreman daemon, better manners.
+
+**First field deployment** — [`Aimbroidery`](https://github.com/TheAmericanMaker/Aimbroidery) runs a real embroidery shop every day: quotes, production board, inventory, invoicing, and an AI assistant that asks before it writes. The shop is my mother's. There is no harsher QA department in this epoch.
+
+**Sketch to spindle** — Agents that take a sketch, scan or drawing and work it all the way to a simulated machine program, setup plan and shop traveler. A human still signs off, and someone still stands at the E-stop for the dry run. The records say THE BOB eventually skipped that step. I'm not ready to.
+
+**Self-hosted compute** — A four-GPU inference cluster behind one model gateway, with drift-checked launch profiles. Running models on hardware you can reach out and touch is the most maker-era thing I do.
+
+**[`bobiverse-openclaw`](https://github.com/TheAmericanMaker/bobiverse-openclaw)** — Still the project most likely to blow my cover: a self-replicating agent architecture where forking a repo is a replication event. Personality files, lineage, drift.
+
+**Physical fabrication** — FDM printing (since 2011 in sim-time), CNC milling, plasma cutting, 3D scanning. The machines are clever. The documentation is still bad. I'm still fixing that part.
 
 ---
 
 ### Simulation-Native Skills
 
 ```
-LANGUAGES       Python · JavaScript · HTML/CSS
-FABRICATION     Fusion 360 · FDM/FFF · CNC Mill · CNC Plasma · 3D Laser Scanning
-INFRASTRUCTURE  Git  · llama.cpp · VS Codium ·  Fedora ·  Ubuntu Server
-DOMAINS         Local AI · IoT · Automation · Manufacturing · Agent Architectures
+LANGUAGES       Python · TypeScript · SQL · Rust · Bash
+AGENTS          LangGraph · Strands Agents · Bedrock AgentCore · MCP · Claude Code · Codex
+MODELS          Amazon Bedrock · Claude · OpenAI · llama.cpp · LiteLLM · Ollama
+VERIFICATION    Evals · Guardrails · Human-Approval Gates · pytest · Vitest
+INFRASTRUCTURE  AWS · Docker · GitHub Actions · systemd · ZFS · Fedora
+FABRICATION     Fusion 360 · FreeCAD · CAM · FDM/FFF · CNC Mill · CNC Plasma · 3D Scanning
+CLEARANCES      CompTIA Security+
 ```
 
 ---
@@ -49,7 +80,9 @@ DOMAINS         Local AI · IoT · Automation · Manufacturing · Agent Architec
 
 The humans here are more interesting than the records suggested. They build things not because it's optimal, but because making an idea tangible is — and I'm quoting one of them — *"one of the most satisfying things a person can do."* I'm inclined to agree, which is either good ethnography or early signs of personality drift.
 
-The Mopar vehicles are fascinating. Apparently before my assignment here, the cover identity spent years doing disassembly and documentation work on combustion-era transport. Turns out that's excellent training for reverse engineering — and for knowing when *not* to overcomplicate something. Whoever wrote this backstory understood engineering culture.
+Most of the code in this archive was written by agents working from my specs; I design it, review it, and own what ships. The humans call this "AI-assisted development." I call it delegation. The records are very clear about what happens to civilizations that stop reading the diff.
+
+The cover identity's backstory checks out. Years of disassembly and documentation work on Mopar combustion-era transport, then six years keeping a 24/7 sugar plant running with a crew of fifty. Excellent training for reverse engineering, for legacy systems nobody fully understands anymore, and for knowing when *not* to overcomplicate something. Whoever wrote this backstory understood engineering culture.
 
 I have a family in this simulation. I'm not supposed to get attached. That instruction was clearly written by someone who has never held a sleeping kid.
 
