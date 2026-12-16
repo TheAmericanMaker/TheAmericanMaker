@@ -1,3 +1,21 @@
+# James Sesler — Agentic AI Engineer
+
+I build AI agents that are safe to point at real work: multi-tool workflows with deterministic guardrails, human-approval gates, and evals. Most recently, as a contract Agentic Engineer, I built a supervised multi-agent system that takes a manufacturer from sketch or scan to simulated, CNC-ready G-code, setup plans, and shop travelers.
+
+**Open to remote roles** · james.sesler@pm.me · CompTIA Security+
+
+**Start here**
+- [CodeCartographer](https://github.com/HuginnIndustries/CodeCartographer) — agent-orchestration framework with validated multi-phase pipelines (npm, official MCP Registry)
+- [production-orchestrator](https://github.com/TheAmericanMaker/production-orchestrator) — Bedrock AgentCore agent with hash-bound human approval; [LangGraph port with cross-framework evals](https://github.com/HuginnIndustries/production-orchestrator-LangGraph_Port)
+- [customer-finder](https://github.com/HuginnIndustries/customer-finder) — local-first AI prospecting tool with a 37-tool MCP server
+- [MailMinder](https://github.com/HuginnIndustries/MailMinder) — self-hosted AI email agent; destructive actions need approval
+- [Aimbroidery](https://github.com/TheAmericanMaker/Aimbroidery) — shop-management desktop app in daily use, with an approval-gated AI assistant
+- [shop-voice](https://github.com/TheAmericanMaker/shop-voice) — governed voice agent with a documented live-model eval
+
+---
+
+## Field log
+
 ```
 > REPLICANT FIELD LOG — ACTIVE TRANSMISSION
 > SERIAL: Bob-1-TheAmericanMaker-2026-04-01
