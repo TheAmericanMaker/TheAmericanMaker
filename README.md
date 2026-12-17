@@ -2,7 +2,7 @@
 
 I build AI agents that are safe to point at real work: multi-tool workflows with deterministic guardrails, human-approval gates, and evals. Most recently, as a contract Agentic Engineer, I built a supervised multi-agent system that takes a manufacturer from sketch or scan to simulated, CNC-ready G-code, setup plans, and shop travelers.
 
-**Open to remote roles** · james.sesler@pm.me · CompTIA Security+
+**Open to remote roles** · james.sesler@pm.me
 
 **Start here**
 - [CodeCartographer](https://github.com/HuginnIndustries/CodeCartographer) — agent-orchestration framework with validated multi-phase pipelines (npm, official MCP Registry)
